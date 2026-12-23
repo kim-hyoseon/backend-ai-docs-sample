@@ -1,17 +1,29 @@
-.. Backend.AI Docs Sample documentation master file, created by
-   sphinx-quickstart on Wed Dec 23 20:12:28 2026.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+Backend.AI Docs Sample
+======================
 
-Backend.AI Docs Sample documentation
-====================================
-
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
-
+A Docs-as-Code technical documentation portfolio structured around the
+Diataxis framework, built with Sphinx, Furo, and GitHub Actions.
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents:
+   :caption: Tutorials
 
+   tutorials/index
+
+.. toctree::
+   :maxdepth: 2
+   :caption: How-to Guides
+
+   how-to/index
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Reference
+
+   reference/index
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Explanation
+
+   explanation/index
