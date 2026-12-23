@@ -18,7 +18,7 @@ Set your cluster endpoint and API key as environment variables:
 
 .. code-block:: bash
 
-   export BACKEND_ENDPOINT="[https://api.example.com](https://api.example.com)"
+   export BACKEND_ENDPOINT="https://api.example.com"
    export BACKEND_ACCESS_KEY="<YOUR_ACCESS_KEY>"
    export BACKEND_SECRET_KEY="<YOUR_SECRET_KEY>"
 
